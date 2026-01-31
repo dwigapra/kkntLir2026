@@ -1,0 +1,51 @@
+
+    .page-wrap{ padding: 90px 5% 80px; max-width: 1000px; margin: 0 auto; }
+    .breadcrumb{ display:flex; flex-wrap:wrap; gap:10px; color:#666; font-size:.95rem; margin-bottom:18px; }
+    .breadcrumb a{ color: var(--primary-color); font-weight: 800; }
+    .hero-article{
+      background: #fff; border-radius: 18px; overflow: hidden;
+      border: 1px solid rgba(0,0,0,0.04);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.06);
+      margin-bottom: 18px;
+    }
+    .hero-cover{
+      height: 320px; background-size: cover; background-position:center; position: relative;
+    }
+    .hero-cover::after{
+      content:''; position:absolute; inset:0;
+      background: linear-gradient(135deg, rgba(15,61,36,0.25) 0%, rgba(0,0,0,0.15) 70%);
+    }
+    .hero-content{ padding: 18px 18px 22px; }
+    .hero-content h1{ color: var(--primary-color); font-size: 2rem; line-height: 1.2; font-weight: 900; margin-bottom: 10px; }
+    .meta{ display:flex; flex-wrap:wrap; gap:12px; color:#666; font-size:.9rem; margin-bottom: 12px; }
+    .pill{
+      display:inline-flex; align-items:center; gap:8px; padding:8px 12px; border-radius:999px;
+      background: rgba(15, 61, 36, 0.08); color: var(--primary-color);
+      border: 1px solid rgba(15, 61, 36, 0.10); font-weight: 900; font-size: .85rem;
+    }
+    .content{
+      background:#fff; border-radius: 18px; padding: 22px;
+      border: 1px solid rgba(0,0,0,0.04);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.06);
+      line-height: 1.85; color:#333;
+    }
+    .content h2{ text-align:left; margin: 18px 0 10px; font-size: 1.4rem; }
+    .content p{ margin-bottom: 14px; color:#444; }
+    .actions{ display:flex; gap:12px; flex-wrap:wrap; margin-top: 18px; }
+    .btn{
+      display:inline-flex; align-items:center; gap:10px;
+      padding: 12px 16px; border-radius: 999px;
+      border: 2px solid rgba(15, 61, 36, 0.18);
+      background: white; color: var(--primary-color); font-weight: 900;
+      cursor: pointer; transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.06);
+      text-decoration: none;
+    }
+    .btn:hover{ transform: translateY(-2px); box-shadow: 0 14px 28px rgba(0,0,0,0.10); background: rgba(212, 175, 55, 0.08); }
+
+    @media (max-width: 768px){
+      .page-wrap{ padding-top: 95px; }
+      .hero-cover{ height: 240px; }
+      .hero-content h1{ font-size: 1.6rem; }
+      .content{ padding: 18px; }
+    }

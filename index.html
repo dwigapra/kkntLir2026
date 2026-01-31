@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>KKNT Kel 08 Kelurahan Lirboyo</title>
+    <!-- Font Awesome untuk Icon -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet" />
+    <!-- AOS Animation CSS -->
+    <link href="https://unpkg.com/aos@next/dist/aos.css" rel="stylesheet">
+    <link href="static/style.css" rel="stylesheet" />
+    <!-- icon -->
+    <link href="static/images/logo.png" rel="icon" />
+  </head>
+  <body>
+    <!-- TOP BAR (Desktop Only via CSS) -->
+    <div class="top-bar">
+      <div class="social-icons">
+        <a href="https://www.instagram.com/kknt08_lirboyo2026?igsh=Z3R4Z2c3ZWZybWJy" >
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://youtube.com/@kknt8_lirboyo2026?si=kZ7osUq6ESS2pnv4">
+          <i class="fab fa-youtube"></i>
+        </a>
+        <a href="https://www.tiktok.com/@kknt08_lirboyo2026?_r=1&amp;_t=ZS-93PSDQ9qBSj">
+          <i class="fab fa-tiktok"></i>
+        </a>
+      </div>
+      <div class="header-center"> KKNT Kel 08 Kelurahan Lirboyo - Website Resmi </div>
+      <div class="date-time" id="clock"> Loading... </div>
+    </div>
+    <!-- NAVBAR (Sticky & Modern) -->
+    <nav class="navbar" id="navbar">
+      <div class="nav-brand">
+        <img alt="Logo KKN-T Lirboyo" src="static/images/logo.png" />
+        <!-- Teks Logo 2 Baris -->
+        <div class="brand-text">
+          <span class="brand-title">KKN-T LIRBOYO</span>
+          <span class="brand-subtitle">KELOMPOK 8</span>
+        </div>
+      </div>
+      <ul class="nav-links">
+        <li>
+          <a href="#beranda" onclick="closeMenu()">Beranda</a>
+        </li>
+        <li>
+          <a href="#profil" onclick="closeMenu()">Profil</a>
+        </li>
+        <li>
+          <a href="#potensi" onclick="closeMenu()">Potensi</a>
+        </li>
+        <li>
+          <a href="#program" onclick="closeMenu()">Program Unggulan</a>
+        </li>
+        <!-- Ubah link navigasi ke #kegiatan -->
+        <li>
+          <a href="#kegiatan" onclick="closeMenu()">Kegiatan KKN</a>
+        </li>
+        <li>
+          <a href="#artikel" onclick="closeMenu()">Artikel</a>
+        </li>
+      </ul>
+      <!-- NAV RIGHT: DIGANTI DENGAN SEARCH & LOGO KEDIRI -->
+      <div class="nav-right">
+        <!-- Search Berfungsi -->
+        <div class="search-container">
+          <input class="search-input" id="searchInput" placeholder="Cari..." type="text" />
+          <div class="search-icon" onclick="toggleSearch()">
+            <i class="fas fa-search"></i>
+          </div>
+        </div>
+      </div>
+      <div class="hamburger" onclick="toggleMenu()">
+        <i class="fas fa-bars"></i>
+      </div>
+    </nav>
+    <!-- SECTION 1: HERO DENGAN CAROUSEL & TYPING EFFECT & AOS -->
+    <section id="beranda">
+      <!-- Carousel Backgrounds -->
+      <div class="carousel-container">
+        <div class="slide active" style="background-image: url('static/images/gmbr1.webp');"></div>
+        <div class="slide" style="background-image: url('static/images/gmbr2.webp');"></div>
+        <div class="slide" style="background-image: url('static/images/gmbr3.webp');"></div>
+        <div class="slide" style="background-image: url('static/images/gmbr9.webp');"></div>
+      </div>
+      <!-- Overlay Gelap -->
+      <div class="hero-overlay"></div>
+      <!-- Konten Teks -->
+      <div class="hero-content">
+        <div class="hero-text-box">
+          <span class="badge-hero" data-aos="fade-down" data-aos-delay="100">Selamat Datang</span>
+          <!-- IMPLEMENTASI TYPING TEXT -->
+          <h1 class="hero-title" data-aos="fade-up" data-aos-delay="200"> Wajah Baru <br />
+            <span class="typing-text"></span>
+          </h1>
+          <p class="hero-desc" data-aos="fade-up" data-aos-delay="400">Mewujudkan kawasan Kampung Hijau yang bebas sampah, edukatif, dan bernilai ekonomi melalui semangat Nusantara Berdampak demi kehidupan yang sehat dan sejahtera.</p>
+          <div class="hero-btns" data-aos="fade-up" data-aos-delay="600">
+            <a class="btn-primary" href="#profil">Profil Kelompok</a>
+            <a class="btn-outline" href="#program">Program Unggulan</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- SECTION 2: PROFIL -->
+    <section id="profil" style="padding: 50px 20px;">
+      <h2 style="text-align: center; margin-bottom: 30px;">
+        <span data-aos="fade-down">Profil KKN-T Kelompok 8</span>
+      </h2>
+      <div data-aos="fade-up" data-aos-delay="100" style="max-width: 800px; margin: 0 auto; text-align: center; color: #555;">
+        <p style="font-size: 1.1rem; margin-bottom: 40px;"> Kami adalah tim <strong>KKN-T "Nusantara Berdampak" Kelompok 8 Tahun 2026</strong> yang bertugas di Kelurahan Lirboyo. Bersinergi dengan masyarakat dan perangkat desa, kami berfokus pada pengembangan <strong>"Kampung Hijau"</strong> untuk menciptakan lingkungan yang mandiri, asri, dan bebas sampah. </p>
+      </div>
+      <div class="visi-misi-container">
+        <div class="profile-card" data-aos="fade-right" data-aos-delay="200">
+          <h3>Visi</h3>
+          <p style="text-align: justify;"> "Mewujudkan Kelurahan Lirboyo sebagai kawasan <strong>Bebas Sampah</strong> melalui pengembangan <strong>Kampung Hijau</strong> berbasis <em>Zero Waste</em> yang edukatif, bernilai ekonomi, dan berkelanjutan demi tercapainya kehidupan yang sehat dan sejahtera." </p>
+        </div>
+        <div class="profile-card" data-aos="fade-left" data-aos-delay="300">
+          <h3>Misi</h3>
+          <ul style="padding-left: 20px; text-align: left;">
+            <li style="margin-bottom: 10px;">Meningkatkan kesadaran dan edukasi pengelolaan sampah sejak dini.</li>
+            <li style="margin-bottom: 10px;">Menerapkan pengelolaan sampah terpadu dengan prinsip 5R ( <em>Reduce, Recycle, Rot</em>). </li>
+            <li style="margin-bottom: 10px;">Mengembangkan potensi ekonomi kreatif berbasis daur ulang dan pengolahan limbah.</li>
+            <li style="margin-bottom: 10px;">Membangun jejaring kerja sama dan wisata edukasi lingkungan berbasis pesantren.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <!-- SECTION 3: POTENSI -->
+    <section id="potensi" style="background-color: #f0f4f1;">
+      <h2>
+        <span data-aos="fade-right">Potensi Wilayah</span>
+      </h2>
+      <div data-aos="fade-left" data-aos-delay="100" style="text-align: center; max-width: 800px; margin: 0 auto;">
+        <p>Pusat Pesantren, Pertanian Urban, dan UMKM Kreatif.</p>
+      </div>
+    </section>
+    <!-- SECTION 4: PROGRAM UNGGULAN -->
+    <section id="program" style="padding: 60px 20px; background-color: #f9fdfa;">
+      <div style="text-align: center; margin-bottom: 50px;">
+        <h2 style="color: #2c3e50; margin-bottom: 10px;">
+          <span data-aos="zoom-in">Program Unggulan</span>
+        </h2>
+        <p data-aos="fade-up" data-aos-delay="100" style="color: #666; max-width: 600px; margin: 0 auto;"> Fokus utama KKN-T Kelompok 8 dalam mewujudkan Lirboyo sebagai Kampung Hijau yang mandiri dan berkelanjutan. </p>
+      </div>
+      <div class="program-grid">
+        <div class="program-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="icon-box">
+            <i class="fas fa-recycle"></i>
+          </div>
+          <h3>Kampung Hijau Zero Waste</h3>
+          <p>Penerapan manajemen sampah terpadu dengan prinsip 5R ( <em>Reduce, Recycle, Rot</em>) serta pemetaan infrastruktur lingkungan. </p>
+        </div>
+        <div class="program-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="icon-box">
+            <i class="fas fa-hand-holding-dollar"></i>
+          </div>
+          <h3>Ekonomi Kreatif Limbah</h3>
+          <p>Pemberdayaan ekonomi melalui pengolahan limbah organik (kompos/eco-enzyme) dan daur ulang anorganik menjadi produk bernilai jual.</p>
+        </div>
+        <div class="program-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="icon-box">
+            <i class="fas fa-chalkboard-teacher"></i>
+          </div>
+          <h3>Edukasi &amp; Budaya 5R</h3>
+          <p>Penanaman karakter peduli lingkungan sejak dini ke sekolah-sekolah dan masyarakat untuk menciptakan budaya pilah sampah yang konsisten.</p>
+        </div>
+        </div>
+    </section>
+    <!-- SECTION 6: KEGIATAN KKN (Grouped / Album) -->
+    <section id="kegiatan">
+      <h2>
+        <span data-aos="flip-up">Kegiatan KKN</span>
+      </h2>
+      <div class="kegiatan-groups" data-aos="fade-up">
+        <!-- GROUP 1: BANK KOMPOS -->
+        <details class="kegiatan-group" open="">
+          <summary>
+            <div class="group-title-wrap">
+              <div class="group-title">Bank Kompos</div>
+              <div class="group-subtitle">Rangkaian kegiatan pengolahan sampah organik menjadi kompos.</div>
+            </div>
+            <div class="group-badge">
+              <i class="fas fa-leaf"></i> 4 Album
+            </div>
+          </summary>
+          <div class="kegiatan-group-content">
+            <div class="album-grid">
+              <div class="album-card">
+                <div class="album-img" style="background-image:url('static/images/gmbr4.webp');"></div>
+                <div class="album-info">
+                  <h4>Persiapan &amp; Pembuatan Bank Kompos</h4>
+                  <p>Koordinasi warga, penyusunan alat-bahan, dan penataan titik Bank Kompos.</p>
+                  <a class="album-link" href="/album/bank-kompos/persiapan-pembuatan">Lihat Album <i class="fas fa-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+              <div class="album-card">
+                <div class="album-img" style="background-image:url('static/images/gmbr5.webp');"></div>
+                <div class="album-info">
+                  <h4>Pelatihan Pengomposan</h4>
+                  <p>Praktik pemilahan organik, pencampuran, dan perawatan (monitoring kelembaban).</p>
+                  <a class="album-link" href="/album/bank-kompos/pelatihan-pengomposan">Lihat Album <i class="fas fa-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+              <div class="album-card">
+                <div class="album-img" style="background-image:url('static/images/gmbr6.webp');"></div>
+                <div class="album-info">
+                  <h4>Panen Kompos &amp; Aplikasi</h4>
+                  <p>Panen kompos, pengayakan, dan aplikasi untuk penghijauan/urban farming.</p>
+                  <a class="album-link" href="/album/bank-kompos/panen-aplikasi">Lihat Album <i class="fas fa-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </details>
+        <!-- GROUP 2: BANK SAMPAH -->
+        <details class="kegiatan-group">
+          <summary>
+            <div class="group-title-wrap">
+              <div class="group-title">Bank Sampah</div>
+              <div class="group-subtitle">Penguatan sistem pilah-setor dan pencatatan tabungan sampah.</div>
+            </div>
+            <div class="group-badge">
+              <i class="fas fa-recycle"></i> 3 Album
+            </div>
+          </summary>
+          <div class="kegiatan-group-content">
+            <div class="album-grid">
+              <div class="album-card">
+                <div class="album-img" style="background-image:url('static/images/gmbr7.webp');"></div>
+                <div class="album-info">
+                  <h4>Sosialisasi Pilah Sampah</h4>
+                  <p>Edukasi kategori sampah, alur setoran, dan manfaat ekonomi Bank Sampah.</p>
+                  <a class="album-link" href="/album/bank-sampah/sosialisasi-pilah">Lihat Album <i class="fas fa-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+              <div class="album-card">
+                <div class="album-img" style="background-image:url('static/images/gmbr6.webp');"></div>
+                <div class="album-info">
+                  <h4>Penimbangan &amp; Pencatatan</h4>
+                  <p>Simulasi penimbangan, pengelompokan anorganik, dan pencatatan buku tabungan.</p>
+                  <a class="album-link" href="/album/bank-sampah/penimbangan-pencatatan">Lihat Album <i class="fas fa-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+              <div class="album-card">
+                <div class="album-img" style="background-image:url('static/images/gmbr4.webp');"></div>
+                <div class="album-info">
+                  <h4>Setor Sampah &amp; Kolaborasi Warga</h4>
+                  <p>Hari setoran, penguatan pengurus, dan penataan tempat penyimpanan.</p>
+                  <a class="album-link" href="/album/bank-sampah/setor-kolaborasi">Lihat Album <i class="fas fa-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </details>
+        <!-- GROUP 3: EDUKASI -->
+        <details class="kegiatan-group">
+          <summary>
+            <div class="group-title-wrap">
+              <div class="group-title">Edukasi</div>
+              <div class="group-subtitle">Kegiatan edukatif 5R untuk sekolah dan masyarakat.</div>
+            </div>
+            <div class="group-badge">
+              <i class="fas fa-chalkboard-teacher"></i> 3 Album
+            </div>
+          </summary>
+          <div class="kegiatan-group-content">
+            <div class="album-grid">
+              <div class="album-card">
+                <div class="album-img" style="background-image:url('static/images/gmbr5.webp');"></div>
+                <div class="album-info">
+                  <h4>Edukasi Anak (PAUD/TK/SD)</h4>
+                  <p>Materi sederhana pilah sampah, permainan edukatif, dan praktik 5R.</p>
+                  <a class="album-link" href="/album/edukasi/edukasi-anak">Lihat Album <i class="fas fa-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+              <div class="album-card">
+                <div class="album-img" style="background-image:url('static/images/gmbr9.webp');"></div>
+                <div class="album-info">
+                  <h4>Workshop 5R untuk Warga</h4>
+                  <p>Pelatihan singkat pengurangan sampah rumah tangga dan daur ulang sederhana.</p>
+                  <a class="album-link" href="/album/edukasi/workshop-5r">Lihat Album <i class="fas fa-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+              <div class="album-card">
+                <div class="album-img" style="background-image:url('static/images/gmbr8.webp');"></div>
+                <div class="album-info">
+                  <h4>Kampanye &amp; Media Informasi</h4>
+                  <p>Poster, konten sosial media, dan kampanye door-to-door untuk konsistensi pilah.</p>
+                  <a class="album-link" href="/album/edukasi/kampanye-media">Lihat Album <i class="fas fa-arrow-right"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- SECTION: ARTIKEL (Landing Cover / 3D Cards) -->
+    <section id="artikel" style="background-color: #f9fdfa;">
+        <h2><span data-aos="zoom-in">Artikel</span></h2>
+
+        <div class="artikel-wrap" data-aos="fade-up" data-aos-delay="100">
+            <!-- CARD 1 -->
+            <article class="article-card" data-tilt>
+                <a class="article-cover" href="/artikel/kampung-hijau-zero-waste"
+                   style="background-image:url('static/images/gmbr1.webp');">
+                    
+                </a>
+                <div class="article-body">
+                    <div class="article-meta">
+                        <span><i class="fa-regular fa-calendar"></i> 31 Jan 2026</span>
+                        
+                    </div>
+                    <h3 class="article-title">
+                        <a href="/artikel/kampung-hijau-zero-waste">Kampung Hijau: Zero Waste dari Rumah</a>
+                    </h3>
+                    <p class="article-excerpt">
+                        Ringkasan singkat langkah-langkah praktis mengurangi sampah harian melalui pemilahan dan 5R.
+                    </p>
+                    <a class="article-cta" href="/artikel/kampung-hijau-zero-waste">Baca Selengkapnya <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </article>
+
+            <!-- CARD 2 -->
+            <article class="article-card" data-tilt>
+                <a class="article-cover" href="/artikel/bank-kompos-panduan"
+                   style="background-image:url('static/images/gmbr6.webp');">
+                    
+                </a>
+                <div class="article-body">
+                    <div class="article-meta">
+                        <span><i class="fa-regular fa-calendar"></i> 31 Jan 2026</span>
+                        
+                    </div>
+                    <h3 class="article-title">
+                        <a href="/artikel/bank-kompos-panduan">Panduan Bank Kompos untuk Warga</a>
+                    </h3>
+                    <p class="article-excerpt">
+                        Mulai dari bahan, proses, hingga tips menghindari bau—semua dirangkum agar mudah diterapkan.
+                    </p>
+                    <a class="article-cta" href="/artikel/bank-kompos-panduan">Baca Selengkapnya <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </article>
+
+            <!-- CARD 3 -->
+            <article class="article-card" data-tilt>
+                <a class="article-cover" href="/artikel/bank-sampah-sistem"
+                   style="background-image:url('static/images/gmbr7.webp');">
+                </a>
+                <div class="article-body">
+                    <div class="article-meta">
+                        <span><i class="fa-regular fa-calendar"></i> 31 Jan 2026</span>
+                        
+                    </div>
+                    <h3 class="article-title">
+                        <a href="/artikel/bank-sampah-sistem">Gerakan Cilik Peduli Lingkungan: Pemilahan Sampah Organik-Anorganik di TK</a>
+                    </h3>
+                    <p class="article-excerpt">
+                        Kegiatan pengabdian kepada masyarakat ini menggunakan pendekatan edukatif-partisipatif melalui penyampaian materi singkat dan permainan sederhana untuk melatih kemampuan siswa TK dalam memilah sampah organik dan non organik. 
+                    </p>
+                    <a class="article-cta" href="/artikel/bank-sampah-sistem">Baca Selengkapnya <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer id="kontak">
+      <div class="footer-grid">
+        <div class="footer-info" data-aos="fade-right">
+          <h3>Hubungi Kami</h3>
+          <div class="contact-row">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Jl. KH. Abdul Karim, Lirboyo, Kota Kediri</span>
+          </div>
+          <div class="contact-row">
+            <i class="fas fa-envelope"></i>
+            <span>kknt.lirboyo@gmail.com</span>
+          </div>
+          <div class="social-icons" style="margin-top: 30px;">
+            <a href="https://www.instagram.com/kknt08_lirboyo2026?igsh=Z3R4Z2c3ZWZybWJy">
+              <i class="fab fa-instagram fa-lg"></i>
+            </a>
+            <a href="https://youtube.com/@kknt8_lirboyo2026?si=kZ7osUq6ESS2pnv4">
+              <i class="fab fa-youtube fa-lg"></i>
+            </a>
+            <a href="https://www.tiktok.com/@kknt08_lirboyo2026?_r=1&amp;_t=ZS-93PSDQ9qBSj">
+              <i class="fab fa-tiktok fa-lg"></i>
+            </a>
+          </div>
+        </div>
+        <div class="map-frame" data-aos="zoom-in" data-aos-delay="200">
+          <!-- Google Maps Embed: Lirboyo, Kec. Mojoroto, Kota Kediri -->
+          <iframe allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15810.785789054822!2d111.98162824068329!3d-7.821919016995207!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e7856e4f0353bf5%3A0x751a3a5750477e68!2sLirboyo%2C%20Kec.%20Mojoroto%2C%20Kota%20Kediri%2C%20Jawa%20Timur!5e0!3m2!1sid!2sid!4v1769395769876!5m2!1sid!2sid"></iframe>
+        </div>
+      </div>
+      <div class="copyright"> © 2023 KKNT Kelurahan Lirboyo. All rights reserved. </div>
+    </footer>
+    <!-- AOS Script -->
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script src="static/main.js"></script>
+  </body>
+</html>
